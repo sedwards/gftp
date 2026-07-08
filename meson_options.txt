@@ -1,6 +1,0 @@
-option('gtk3', type : 'boolean', value : true)
-option('gtk2', type : 'boolean', value : false)
-option('gtkport', type : 'boolean', value : true)
-option('textport', type: 'boolean', value: true)
-option('gtkwarnings', type: 'boolean', value: false)
-option('ssl', type : 'boolean', value : true)
